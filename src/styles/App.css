@@ -1,0 +1,270 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  padding: 2rem 1.25rem 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.crud-card {
+  width: 100%;
+  max-width: 1040px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06);
+  border: 1px solid #f1f5f9;
+  padding: 1.85rem 2rem 2.25rem;
+}
+
+/* Header */
+.crud-header {
+  margin-bottom: 1rem;
+}
+
+.crud-title {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.crud-subtitle-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
+}
+
+.crud-subtitle {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.mvc-pill {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #475569;
+  background-color: #f1f5f9;
+  padding: 0.15rem 0.55rem;
+  border-radius: 6px;
+}
+
+.header-divider {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin-bottom: 1.35rem;
+}
+
+/* Form Row */
+.crud-form {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+
+.crud-input {
+  flex: 1;
+  height: 40px;
+  padding: 0 0.85rem;
+  font-size: 0.92rem;
+  color: #1e293b;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.crud-input::placeholder {
+  color: #64748b;
+}
+
+.crud-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-add {
+  height: 40px;
+  padding: 0 1.15rem;
+  background-color: #1d63ed;
+  color: #ffffff;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.btn-add:hover:not(:disabled) {
+  background-color: #1752c7;
+}
+
+.btn-cancel {
+  height: 40px;
+  padding: 0 0.95rem;
+  background-color: #e2e8f0;
+  color: #334155;
+  font-size: 0.88rem;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background-color: #cbd5e1;
+}
+
+/* Alerts & Loading */
+.validation-alert {
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.loading-text {
+  padding: 2rem 0;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* Table */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+}
+
+.crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.94rem;
+}
+
+.crud-table th,
+.crud-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+}
+
+.crud-table th:last-child,
+.crud-table td:last-child {
+  border-right: none;
+}
+
+.crud-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.crud-table thead th {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.col-id {
+  width: 10%;
+}
+
+.col-fname {
+  width: 27%;
+}
+
+.col-lname {
+  width: 27%;
+}
+
+.col-actions {
+  width: 36%;
+}
+
+.crud-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.row-editing {
+  background-color: #fffbeb !important;
+}
+
+.empty-row {
+  text-align: center;
+  color: #64748b;
+  padding: 1.75rem !important;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.btn-edit {
+  background-color: #f59e0b;
+  color: #ffffff;
+  font-size: 0.82rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 5px;
+}
+
+.btn-edit:hover {
+  background-color: #d97706;
+}
+
+.btn-delete {
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 0.82rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 5px;
+}
+
+.btn-delete:hover {
+  background-color: #b91c1c;
+}
+
+@media (max-width: 640px) {
+  .crud-card {
+    padding: 1.25rem;
+  }
+
+  .crud-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
